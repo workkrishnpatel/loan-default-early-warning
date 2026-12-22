@@ -1,0 +1,16 @@
+{
+  "pointers": [
+    "Built loan early warning cohorts and an interpretable logistic roll risk model with cure offer ROI ranking.",
+    "Joined account plans to monthly DPD logs to explain roll risk by tenure, product type, and payment stress.",
+    "Compared logistic, forest, and boosting models; shipped coefficients plus a 100k USD collections budget plan.",
+    "Quantified expected loss avoided from cure offers using roll probability and recovery rate assumptions carefully.",
+    "Delivered five notebooks covering EDA, features, models, collections budget optimization, and business insights."
+  ],
+  "lengths": [
+    107,
+    106,
+    109,
+    113,
+    112
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "seed": 42,
+  "n_accounts": 6000,
+  "n_payment_rows": 80966,
+  "early_delinquency_rate": 0.4375,
+  "roll_to_default_rate": 0.19566666666666666,
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.9806334493610933,
+      "average_precision": 0.870198311411169,
+      "accuracy": 0.9493333333333334,
+      "precision": 0.8108882521489972,
+      "recall": 0.9658703071672355,
+      "f1": 0.881619937694704,
+      "brier": 0.04143042479813301,
+      "threshold": 0.5
+    },
+    "random_forest": {
+      "roc_auc": 0.991884654645399,
+      "average_precision": 0.9604590107738459,
+      "accuracy": 0.9533333333333334,
+      "precision": 0.8105849582172702,
+      "recall": 0.9931740614334471,
+      "f1": 0.8926380368098159,
+      "brier": 0.03603370009895115,
+      "threshold": 0.5
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.9933578584536733,
+      "average_precision": 0.9662503504893192,
+      "accuracy": 0.9693333333333334,
+      "precision": 0.8945686900958466,
+      "recall": 0.9556313993174061,
+      "f1": 0.9240924092409241,
+      "brier": 0.02223461544120776,
+      "threshold": 0.5
+    }
+  },
+  "primary_model": "logistic_regression",
+  "top_coefficients": [
+    {
+      "feature": "num__dpd30_share",
+      "coefficient": 3.651893893504546,
+      "abs_coefficient": 3.651893893504546
+    },
+    {
+      "feature": "num__pay_ratio",
+      "coefficient": 3.190107118733008,
+      "abs_coefficient": 3.190107118733008
+    },
+    {
+      "feature": "num__std_dpd",
+      "coefficient": 3.1830652166056503,
+      "abs_coefficient": 3.1830652166056503
+    },
+    {
+      "feature": "num__months_dpd30",
+      "coefficient": -2.3202078411549154,
+      "abs_coefficient": 2.3202078411549154
+    },
+    {
+      "feature": "num__dpd_trend",
+      "coefficient": 1.3116113627043842,
+      "abs_coefficient": 1.3116113627043842
+    },
+    {
+      "feature": "num__prior_pay_ratio",
+      "coefficient": -1.1897438811101764,
+      "abs_coefficient": 1.1897438811101764
+    },
+    {
+      "feature": "num__recent_mean_dpd",
+      "coefficient": 0.8985760423498126,
+      "abs_coefficient": 0.8985760423498126
+    },
+    {
+      "feature": "num__prior_mean_dpd",
+      "coefficient": -0.8523880309479512,
+      "abs_coefficient": 0.8523880309479512
+    },
+    {
+      "feature": "num__months_logged",
+      "coefficient": 0.6413517961581732,
+      "abs_coefficient": 0.6413517961581732
+    },
+    {
+      "feature": "num__tenure_months",
+      "coefficient": 0.6413517961581732,
+      "abs_coefficient": 0.6413517961581732
+    }
+  ],
+  "best_offer": {
+    "offer": "Settlement discount",
+    "cost_per_account": 180.0,
+    "relative_cure_rate": 0.36,
+    "mean_expected_saved": 596.7199234742786,
+    "mean_net_value": 416.71992347427863,
+    "total_net_value": 2500319.5408456717,
+    "positive_net_share": 0.2906666666666667
+  },
+  "recommended_budget_allocation": {
+    "budget": 100000.0,
+    "cost_per_account": 180.0,
+    "cure_rate": 0.36,
+    "recovery_rate": 0.22,
+    "n_treated": 555,
+    "spend": 99900.0,
+    "expected_loss_avoided": 2557286.683955797,
+    "expected_net": 2457386.683955797,
+    "roi": 24.59846530486283,
+    "treated_ids_sample": [
+      "LN02522",
+      "LN00360",
+      "LN05191",
+      "LN01905",
+      "LN03214",
+      "LN05288",
+      "LN01254",
+      "LN00675",
+      "LN03007",
+      "LN03246"
+    ]
+  },
+  "budget_frontier": [
+    {
+      "budget": 25000,
+      "expected_net": 1247492.6226776766,
+      "expected_loss_avoided": 1272332.6226776766,
+      "n_treated": 138,
+      "roi": 50.22112007559085
+    },
+    {
+      "budget": 50000,
+      "expected_net": 1814206.2537866998,
+      "expected_loss_avoided": 1864066.2537866998,
+      "n_treated": 277,
+      "roi": 36.38600589223225
+    },
+    {
+      "budget": 100000,
+      "expected_net": 2457386.683955797,
+      "expected_loss_avoided": 2557286.683955797,
+      "n_treated": 555,
+      "roi": 24.59846530486283
+    },
+    {
+      "budget": 200000,
+      "expected_net": 3030287.8293785457,
+      "expected_loss_avoided": 3230267.8293785457,
+      "n_treated": 1111,
+      "roi": 15.152954442336963
+    },
+    {
+      "budget": 400000,
+      "expected_net": 3162318.90021236,
+      "expected_loss_avoided": 3476238.90021236,
+      "n_treated": 1744,
+      "roi": 10.073645834009811
+    }
+  ],
+  "top_segments": [
+    {
+      "product_type": "Home Equity",
+      "tenure_bucket": "13to24",
+      "n": 400,
+      "default_rate": 0.14,
+      "early_rate": 0.34,
+      "mean_risk": 0.18665962509162923,
+      "mean_balance": 109313.905175,
+      "total_balance": 43725562.07,
+      "risk_exposure": 8161797.022906964
+    },
+    {
+      "product_type": "SME",
+      "tenure_bucket": "13to24",
+      "n": 319,
+      "default_rate": 0.2006269592476489,
+      "early_rate": 0.45454545454545453,
+      "mean_risk": 0.2579402962668055,
+      "mean_balance": 57996.549028213165,
+      "total_balance": 18500899.14,
+      "risk_exposure": 4772127.405373887
+    },
+    {
+      "product_type": "Auto",
+      "tenure_bucket": "13to24",
+      "n": 704,
+      "default_rate": 0.17897727272727273,
+      "early_rate": 0.41761363636363635,
+      "mean_risk": 0.22928214617618717,
+      "mean_balance": 29042.720667613637,
+      "total_balance": 20446075.35,
+      "risk_exposure": 4687920.037128038
+    },
+    {
+      "product_type": "Home Equity",
+      "tenure_bucket": "7to12",
+      "n": 194,
+      "default_rate": 0.15463917525773196,
+      "early_rate": 0.38144329896907214,
+      "mean_risk": 0.18524715295788025,
+      "mean_balance": 122939.73139175258,
+      "total_balance": 23850307.89,
+      "risk_exposure": 4418201.633791368
+    },
+    {
+      "product_type": "Personal",
+      "tenure_bucket": "13to24",
+      "n": 1104,
+      "default_rate": 0.19655797101449277,
+      "early_rate": 0.4447463768115942,
+      "mean_risk": 0.2586496125163781,
+      "mean_balance": 14613.50447463768,
+      "total_balance": 16133308.94,
+      "risk_exposure": 4172874.1059380183
+    }
+  ],
+  "intervention_catalog": [
+    {
+      "offer": "Reminder SMS and call",
+      "cost_per_account": 8.0,
+      "relative_cure_rate": 0.08,
+      "notes": "Low cost early stage outreach"
+    },
+    {
+      "offer": "Fee waiver",
+      "cost_per_account": 40.0,
+      "relative_cure_rate": 0.16,
+      "notes": "Waive late fees for mild delinquency"
+    },
+    {
+      "offer": "Payment plan restructure",
+      "cost_per_account": 75.0,
+      "relative_cure_rate": 0.25,
+      "notes": "Extend tenor or lower installment"
+    },
+    {
+      "offer": "Settlement discount",
+      "cost_per_account": 180.0,
+      "relative_cure_rate": 0.36,
+      "notes": "Deep cure for high balance risk"
+    }
+  ]
+}
